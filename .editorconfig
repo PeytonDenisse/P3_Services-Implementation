@@ -1,0 +1,30 @@
+
+// Archivo de configuración para editores de código
+root = true
+
+[*]
+// codificación de caracteres
+charset = utf-8
+// tipo de indentación
+indent_style = space
+// número de espacios para la indentación
+indent_size = 2
+// agrega una nueva línea al final de cada archivo
+insert_final_newline = true
+//borra espacios al final de cada línea
+trim_trailing_whitespace = true
+
+
+// configuración específica para archivos JavaScript
+[*.js]
+// tipo de comillas
+quotes_type = single
+
+// configuración específica para archivos Markdown
+[*.md]
+// desactiva la regla de longitud máxima de línea para archivos Markdown
+max_line_length = off
+// no eliminar espacios al final de las líneas en archivos Markdown
+trim_trailing_whitespace = false
+
+
